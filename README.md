@@ -2,7 +2,10 @@
 
 My notes from the Linux Administration Lab (Computer Systems Engineering, AAUP), as a PowerPoint deck.
 
-**File:** `Linux_Lab_Notes.pptx` (118 slides)
+**Files:**
+
+- `Linux_Lab_Notes.pptx`: the slides (129 slides)
+- `Linux_Lab_Cheat_Sheet.pdf`: every command in its general form, with its options listed under it
 
 ## Contents
 
@@ -26,4 +29,4 @@ The slides follow the order of the labs. Each lab's tasks come right after its t
 16. Mounting: `mount`, `umount`
 17. Bash scripting: variables, `if`, loops, `case`
 
-The deck is updated after each lab.
+The deck and the cheat sheet are updated after each lab.
